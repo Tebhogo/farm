@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/farm/static/css/main.49b132e1.css",
+    "main.js": "/farm/static/js/main.8c63f7b4.js",
+    "index.html": "/farm/index.html",
+    "main.49b132e1.css.map": "/farm/static/css/main.49b132e1.css.map",
+    "main.8c63f7b4.js.map": "/farm/static/js/main.8c63f7b4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.49b132e1.css",
+    "static/js/main.8c63f7b4.js"
+  ]
+}
